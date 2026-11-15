@@ -11,7 +11,7 @@
    Все пути относительные ('./…'), чтобы работать и на GitHub Pages subpath.
    ============================================================ */
 
-const CACHE = 'tea-app-v4';
+const CACHE = 'tea-app-v5';
 const SHELL = [
   './',
   './index.html',
