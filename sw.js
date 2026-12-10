@@ -11,7 +11,7 @@
    Все пути относительные ('./…'), чтобы работать и на GitHub Pages subpath.
    ============================================================ */
 
-const CACHE = 'tea-app-v5';
+const CACHE = 'tea-app-v6';
 const SHELL = [
   './',
   './index.html',
@@ -25,7 +25,9 @@ const SHELL = [
   './assets/logo.png',
   './assets/icon-192.png',
   './assets/icon-512.png',
-  './assets/apple-touch-icon.png'
+  './assets/apple-touch-icon.png',
+  './fonts/Montserrat-VF.woff2',
+  './fonts/Inter-VF.woff2'
 ];
 
 self.addEventListener('install', (event) => {
